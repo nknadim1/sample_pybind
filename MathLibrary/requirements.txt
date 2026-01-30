@@ -1,0 +1,11 @@
+# Python dependencies for MathLibrary project
+# Install with: pip install -r requirements.txt
+
+# Testing
+pytest>=7.4.0
+
+# Optional: for numerical work (example)
+numpy>=1.24.0
+
+# Build dependencies (automatically handled by CMake, but listed here for reference)
+# pybind11 - fetched by CMake via FetchContent
